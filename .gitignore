@@ -1,0 +1,8 @@
+models/
+__pycache__/
+pages/__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pkl
+data/diabetic_data.csv
+test_heatmap.html
