@@ -2,12 +2,6 @@
 
 > AI-powered hospital operations command center built on the UCI Diabetes Hospital Readmission dataset (130 US hospitals, 101,766 patient records, 1999–2008).
 
----
-
-## 🔗 Live Demo
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-url.streamlit.app)
-
-> 👆 Replace with your Streamlit Cloud URL after deployment
 
 ---
 
